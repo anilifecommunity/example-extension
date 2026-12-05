@@ -1,7 +1,10 @@
 # AniLife Example.org WASM provider
 
+[How to extract Videos/Guide to AI on how to turn a website into a Provider, How to bypass Certain Safety Measures etc](https://github.com/anilifecommunity/example-extension/blob/main/howto.md)
 A minimal Rust/WIT example for testing AniLife's provider HTTP host function.
-
+--
+ONLY FOR EDUCATIONAL PURPOSES, I AM NOT RESPONSIBLE, THIS GUIDE ASSUMES YOU HAVE THE PERMISSION TO TURN THE SITE INTO A PROVIDER, DO NOT USE THIS FOR ILLEGAL SHIT
+--
 ## What it does
 
 1. AniLife reads provider metadata from the `info` export.
